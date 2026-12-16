@@ -20,6 +20,10 @@ cmake --build build --config Release
 
 Geode's CMake integration packages the built mod. Install the resulting `.geode` file with Geode.
 
+## Automated platform builds
+
+GitHub Actions builds Windows, macOS, iOS, Android 32-bit, and Android 64-bit packages on pushes to `main` and on manual runs. The **Build Geode Mod** workflow combines these into a single `.geode` artifact.
+
 ## Setting
 
 Use the **Enabled** setting in Geode's mod settings to show or hide the counter.
