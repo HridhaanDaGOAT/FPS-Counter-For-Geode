@@ -72,7 +72,7 @@ jobs:
 
       - uses: actions/upload-artifact@v7
         with:
-        name: FPS-Counter-For-Geode-Windows-Android
+          name: FPS-Counter-For-Geode-Windows-Android
           path: ${{ steps.build.outputs.build-output }}
 
   package-ios:
@@ -82,12 +82,12 @@ jobs:
 
     steps:
       - uses: geode-sdk/build-geode-mod/combine@main
-      id: build
+        id: build
 
       - uses: actions/upload-artifact@v7
-      with:
-        name: FPS-Counter-For-Geode-iOS
-        path: ${{ steps.build.outputs.build-output }}
+        with:
+          name: FPS-Counter-For-Geode-iOS
+          path: ${{ steps.build.outputs.build-output }}
 
   package-macos:
     name: Package macOS
@@ -96,9 +96,9 @@ jobs:
 
     steps:
       - uses: geode-sdk/build-geode-mod/combine@main
-      id: build
+        id: build
 
       - uses: actions/upload-artifact@v7
-      with:
-        name: FPS-Counter-For-Geode-macOS
-        path: ${{ steps.build.outputs.build-output }}
+        with:
+          name: FPS-Counter-For-Geode-macOS
+          path: ${{ steps.build.outputs.build-output }}
