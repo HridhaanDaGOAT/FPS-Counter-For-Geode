@@ -1,0 +1,26 @@
+{
+    "geode": "6.1.0",
+    "gd": {
+        "win": "2.2091",
+        "android": "2.2091",
+        "mac": "2.2091",
+        "ios": "2.2091"
+    },
+    "version": "1.0.0",
+    "id": "fpscounter.fps-counter",
+    "name": "FPS Counter",
+    "developer": "FPS Counter For Geode",
+    "description": "Displays a real-time FPS counter on every screen.",
+    "settings": {
+        "enabled": {
+            "name": "Enabled",
+            "type": "bool",
+            "default": true,
+            "description": "Show the FPS counter."
+        }
+    },
+    "tags": [
+        "offline",
+        "utility"
+    ]
+}
